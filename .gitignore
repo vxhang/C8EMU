@@ -1,7 +1,4 @@
-.vs/c8emu/FileContentIndex/39815638-252f-478b-9c8e-2105782be45a.vsidx
-.vs/c8emu/v17/Browse.VC.db
-.vs/c8emu/v17/Browse.VC.db-shm
-.vs/c8emu/v17/Browse.VC.db-wal
-.vs/c8emu/v17/Browse.VC.opendb
-.vs/c8emu/v17/ipch/AutoPCH/f35acd704eec8c63/C8EMU.ipch
+.vs
 c8emu.vcxproj.user
+c8emu
+x64
